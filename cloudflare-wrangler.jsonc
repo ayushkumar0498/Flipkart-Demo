@@ -1,0 +1,13 @@
+{
+  "name": "flipkart-demo-api",
+  "main": "cloudflare-worker.mjs",
+  "compatibility_date": "2026-12-25",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "flipkart-demo-db",
+      "database_id": "778d264e-7084-4019-9044-9459d3a2d318"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 // From the project root, run node build-pages.mjs after npm ci.
 import {build} from 'vite';
 import {writeFile,readFile,readdir} from 'node:fs/promises';
-const host='https://swiftkart-plus.red-cosmos-2895.chatgpt.site';
+const host='https://flipkart-demo-api.ayushkumar0498.workers.dev';
 const outDir='pages-dist';
 await build({configFile:false,base:'./',publicDir:false,plugins:[{
  name:'github-pages-store',enforce:'pre',
@@ -57,7 +57,7 @@ await writeFile(outDir+'/index.html',`<!doctype html>
 <meta name="robots" content="noindex">
 <link rel="icon" href="./public/favicon.svg">
 <link rel="stylesheet" href="./storefront.css">
-<script type="module" src="./storefront.js?v=panel1"></script>
+<script type="module" src="./storefront.js?v=cf1"></script>
 </head><body><div id="root"><p>Loading the demo store…</p></div></body></html>
 `);
 
